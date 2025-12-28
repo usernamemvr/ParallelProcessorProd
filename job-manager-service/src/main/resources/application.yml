@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: job-manager-service
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/parallel_processor
+    username: root
+    password: root
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,env,beans,mappings
+
+  endpoint:
+    health:
+      show-details: always

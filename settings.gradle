@@ -1,0 +1,4 @@
+rootProject.name = 'ParallelProcessorProd'
+
+include 'job-manager-service'
+include 'worker-service'
